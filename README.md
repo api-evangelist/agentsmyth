@@ -90,26 +90,26 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Agentsmyth Authentication](https://apis.io/security/agentsmyth/agentsmyth-authentication/)
-- [Agentsmyth Domain Security](https://apis.io/security/agentsmyth/agentsmyth-domain-security/)
+- [AgentSmyth Authentication](https://apis.io/security/agentsmyth/agentsmyth-authentication/)
+- [AgentSmyth Domain Security](https://apis.io/security/agentsmyth/agentsmyth-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Agentsmyth Scopes](https://apis.io/scopes/agentsmyth/agentsmyth-scopes/)
+- [AgentSmyth Scopes](https://apis.io/scopes/agentsmyth/agentsmyth-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Agentsmyth Plans Pricing](https://apis.io/plans/agentsmyth/agentsmyth-plans-pricing/)
+- [AgentSmyth Plans Pricing](https://apis.io/plans/agentsmyth/agentsmyth-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Agentsmyth Rate Limits](https://apis.io/rate-limits/agentsmyth/agentsmyth-rate-limits/)
+- [AgentSmyth Rate Limits](https://apis.io/rate-limits/agentsmyth/agentsmyth-rate-limits/)
 
 ## Where to find this API
 
@@ -123,7 +123,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 22.3** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 23.9** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
@@ -132,9 +132,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 36.8 |
+| Access clarity | 48.9 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 24.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,8 +159,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 39.7** — Securities & Market Data
+**Regulatory alignment 34.5** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agentsmyth/](https://apis.io/providers/agentsmyth/).
 
